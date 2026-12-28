@@ -239,7 +239,7 @@ Through this project, I gained practical experience in:
 
 ## Author
 
-**Vishwa Sabaris V**
+**Vishwa Sabaris V, Ishrath Sherin I**
 
 B.E. Computer Science and Engineering (Artificial Intelligence & Machine Learning)
 
